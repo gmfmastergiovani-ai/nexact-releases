@@ -4,7 +4,7 @@ Repositório público oficial para distribuição de instaladores e artefatos de
 
 Este repositório não contém código-fonte dos produtos. Ele é usado apenas para publicar arquivos binários oficiais, checksums e notas de versão.
 
-## NexactCAD Beta 0.3.0 — Build 63
+## NexactCAD Beta 0.3.0 — Build 64
 
 A versão corrente está disponível como prerelease pública para Windows x64.
 Os instaladores ainda não possuem assinatura digital Authenticode. Antes de
@@ -17,5 +17,6 @@ e confira o SHA-256 publicado.
   assinatura; instalação integrada permanece bloqueada;
 - certificado Authenticode: planejado após a validação comercial inicial.
 
-O Build 62 permanece preservado no histórico. O Build 63 corrige a associação
-`.dnx` do instalador e introduz a política transitória segura do Update Center.
+Os Builds 62 e 63 permanecem preservados no histórico. O Build 64 incorpora o
+HOTFIX 0.3.0-H01 para o relatório DXF responsivo, rolável e consolidado, sem
+alterar a compatibilidade geométrica ou a política transitória do Update Center.
